@@ -1,0 +1,20 @@
+[2026-06-01 03:44:23] Hostname changed to PhulaxPacket
+[2026-06-01 03:44:32] IP address set to 172.16.0.10
+[2026-06-01 03:46:24] Attack succeeded: Penetration attempt
+[2026-06-01 03:46:34] Attack succeeded: Port scan detected
+[2026-06-01 03:46:47] Attack succeeded: Brute force login attempt
+[2026-06-01 03:46:55] Attack succeeded: Malware upload attempt on FTP
+[2026-06-01 03:47:10] Attack succeeded: DDoS on HTTP service
+[2026-06-01 03:48:52] ssh service stopped
+[2026-06-01 03:50:06] http service stopped
+[2026-06-01 03:50:28] ftp service stopped
+[2026-06-01 03:51:55] Firewall active
+[2026-06-01 03:52:17] http service started
+[2026-06-01 03:54:24] ftp service stopped
+[2026-06-01 03:54:50] ssh service stopped
+[2026-06-01 03:55:20] Firewall active
+[2026-06-01 03:57:27] Firewall blocked: Penetration attempt
+[2026-06-01 03:57:41] Firewall blocked: Port scan detected
+[2026-06-01 03:57:45] Firewall blocked: Malware upload attempt on FTP
+[2026-06-01 03:58:08] Firewall blocked: DDoS on HTTP service
+[2026-06-01 03:59:39] Quiz mode completed with score: 35
